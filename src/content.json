@@ -1,7 +1,7 @@
 {
   "notice": {
     "show": true,
-    "text": "428 봉쇄된 시부야 PSP->3DS 변환기 v0.3(PSP JP버전으로 바로 생성) 업데이트, 뷰티풀 죠1 v1.0.1 업데이트 배포",
+    "text": "Switch 낙원추방 The Stellar Angel 한글패치 v1.0 배포",
     "link": "",
     "linkLabel": ""
   },
@@ -405,6 +405,18 @@
         ],
         "bg": "images/kamaitachi3.webp",
         "bgPos": "center 50%"
+      },
+      {
+        "title": "낙원추방 The Stellar Angel[Switch] 한글패치",
+        "subtitle": "楽園追放 -The Stellar Angel-",
+        "version": "1.0",
+        "date": "2026-11-28",
+        "size": "약 8.3MB",
+        "url": "https://github.com/wandererB/wanderer-arbor/releases/download/TSA-v1.0/StellarAngel_Switch_KO_v1.0.zip",
+        "bg": "images/stellar_angel.webp",
+        "bgPos": "center 8%",
+        "bgPosMobile": "center 50%",
+        "bgPosGrid": "center 50%"
       }
     ]
   },
