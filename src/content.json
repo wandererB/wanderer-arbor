@@ -412,7 +412,7 @@
         "version": "1.0",
         "date": "2026-11-28",
         "size": "약 2.1MB",
-        "note": "원본 게임 데이터가 없는 xdelta 패치입니다. 가지고 계신 게임 파일에 적용하세요.",
+        "note": "원본 게임 데이터가 없는 xdelta 패치입니다. 정품 게임 파일에 적용하세요.",
         "url": "https://github.com/wandererB/wanderer-arbor/releases/download/TSA-v1.0/StellarAngel_Switch_KO_v1.0_xdelta.zip",
         "bg": "images/stellar_angel.webp",
         "bgPos": "center 8%",
