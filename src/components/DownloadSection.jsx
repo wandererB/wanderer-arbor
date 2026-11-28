@@ -26,7 +26,8 @@ export default function DownloadSection({
   // defaultLayout: 토글을 아직 안 눌러 본 방문자가 처음 보는 보기("list" | "grid").
   defaultLayout = "list",
 } = {}) {
-  const downloads = items || content.downloads || [];
+  // "hidden": true 인 항목은 잠시 내린 것이다. 지우지 않고 남겨 두었다가 그 줄만 빼면 다시 나온다.
+  const downloads = (items || content.downloads || []).filter((d) => !d.hidden);
   const [layout, setLayout] = useState(() =>
     allowGrid ? readLayout(id, defaultLayout) : "list"
   );
