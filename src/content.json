@@ -1,6 +1,6 @@
 {
   "notice": {
-    "show": true,
+    "show": false,
     "text": "Switch 낙원추방 The Stellar Angel 한글패치 v1.0 배포",
     "link": "",
     "linkLabel": ""
@@ -407,6 +407,7 @@
         "bgPos": "center 50%"
       },
       {
+        "hidden": true,
         "title": "낙원추방 The Stellar Angel[Switch] 한글패치",
         "subtitle": "楽園追放 -The Stellar Angel-",
         "version": "1.0",

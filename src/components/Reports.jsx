@@ -122,6 +122,7 @@ function targetGroups() {
   const tools = [];
   const push = (out, items) =>
     (items || []).forEach((it) => {
+      if (it.hidden) return; // 내린 패치는 제보 대상에서도 뺀다
       // "마장기신 3 한글패치 (PS Vita)" 처럼 뒤에 말이 더 붙는 제목이 있어
       //  끝이 아니라 중간의 "한글패치" 도 지우고 공백을 정리한다.
       const t = (it.title || "")
