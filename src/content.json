@@ -405,6 +405,18 @@
         ],
         "bg": "images/kamaitachi3.webp",
         "bgPos": "center 50%"
+      },
+      {
+        "title": "낙원추방 The Stellar Angel[Switch] 한글패치",
+        "subtitle": "楽園追放 -The Stellar Angel-",
+        "version": "",
+        "date": "",
+        "size": "",
+        "url": "",
+        "bg": "images/stellar_angel.webp",
+        "bgPos": "center 31%",
+        "bgPosMobile": "center 77%",
+        "bgPosGrid": "center 79%"
       }
     ]
   },
