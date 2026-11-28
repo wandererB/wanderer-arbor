@@ -414,9 +414,9 @@
         "size": "",
         "url": "",
         "bg": "images/stellar_angel.webp",
-        "bgPos": "center 31%",
-        "bgPosMobile": "center 77%",
-        "bgPosGrid": "center 79%"
+        "bgPos": "center 36%",
+        "bgPosMobile": "center 50%",
+        "bgPosGrid": "center 50%"
       }
     ]
   },
